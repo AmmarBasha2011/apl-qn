@@ -1,20 +1,20 @@
 {
-  "name": "qn",
-  "package": "qn",
-  "version": "1.0.0",
-  "title": "مكتبة qn — مكتبة qn للغة APL للغة APL",
-  "description": "مكتبة qn للغة APL. كلمات عربية للغة APL تلف حزمة qn.",
-  "entry": "qn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qn"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qn"
+ "name": "qn",
+ "package": "qn",
+ "version": "1.0.0",
+ "title": "مكتبة qn للغة APL",
+ "description": "مكتبة qn للغة APL. كلمات عربية للغة APL تلف حزمة qn.",
+ "entry": "qn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qn"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qn"
 }
