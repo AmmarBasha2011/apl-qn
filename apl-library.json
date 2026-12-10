@@ -3,7 +3,7 @@
  "package": "qn",
  "version": "1.0.0",
  "title": "مكتبة qn للغة APL",
- "description": "مكتبة qn للغة APL. كلمات عربية للغة APL تلف حزمة qn.",
+ "description": "دوال مساعدة يومية بأسماء عربية: الملفات والرسم والتحميل.",
  "entry": "qn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
